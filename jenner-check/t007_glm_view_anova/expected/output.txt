@@ -1,0 +1,31 @@
+      The GLM Procedure      
+   Class Level Information   
+
+Class       Levels  Values   
+--------  --------  ---------
+view             5  0 1 2 3 4
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                            The GLM Procedure                             
+                      Dependent Variable: log_price                       
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4         1.11091      0.27773      1.55    0.2287
+Error                  19         3.40846      0.17939                    
+Corrected Total        23         4.51937                                 
+
+R-Square  Coeff Var  Root MSE  log_price Mean
+--------  ---------  --------  --------------
+0.245811    3.23884  0.423548       13.077142
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+view             4    1.11091      0.27773      1.55    0.2287
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+view             4      1.11091      0.27773      1.55    0.2287
+

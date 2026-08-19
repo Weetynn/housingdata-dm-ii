@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T11:53:26Z",
+  "_captured_run_id": "r_77dc2cbf050f44ceae825fa56fbdf31d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote house_imputed (10 rows, 9 columns).",
+    "NOTE: Output dataset stats_continuous has 1 observations and 20 variables.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

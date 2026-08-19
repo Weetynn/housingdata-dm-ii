@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bathrooms_convert_outliers",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "a24a4c680b346a572847aed5b47b2fb7bd7e5655",
+  "source_commit": "dc586a773fecdac5b68f10691ed72eb558819c7d",
+  "notes": "Lines 1-93: convert character bathrooms to numeric via INPUT(BEST32.), then flag IQR outliers with PROC UNIVARIATE + a manual bounds DATA step. m_data.house replaced with 20 inline rows in the raw shape (bathrooms as text) since the original libname is external to the repo."
+}

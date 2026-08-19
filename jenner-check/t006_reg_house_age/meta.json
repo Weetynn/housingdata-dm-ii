@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_reg_house_age",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "a24a4c680b346a572847aed5b47b2fb7bd7e5655",
+  "source_commit": "dc586a773fecdac5b68f10691ed72eb558819c7d",
+  "notes": "Lines 836-841, 1380-1387: Hypothesis 1 from the README ('older houses tend to have lower prices') -- PROC REG of log_price on house_age. 20 inline rows stand in for house_transformed."
+}

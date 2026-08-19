@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA house_filtered
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote house_filtered (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA house_transformed
+
+
+NOTE: Read 10 rows from house_filtered.
+NOTE: Wrote house_transformed (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA house_transformed
+
+
+NOTE: Read 10 rows from house_transformed.
+NOTE: Wrote house_transformed (10 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA house_scaled
+
+
+NOTE: Read 10 rows from house_transformed.
+NOTE: Wrote house_scaled (10 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC STANDARD data=house_scaled
+
+NOTE: Standardized 10 rows, 10 variables.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

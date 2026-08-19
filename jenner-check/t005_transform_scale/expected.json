@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T11:53:26Z",
+  "_captured_run_id": "r_6668fcf09ee34bfab4d4ad4020d3fcff",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote house_filtered (10 rows, 11 columns).",
+    "NOTE: Wrote house_transformed (10 rows, 11 columns).",
+    "NOTE: Wrote house_transformed (10 rows, 19 columns).",
+    "NOTE: Wrote house_scaled (10 rows, 19 columns).",
+    "NOTE: Standardized 10 rows, 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

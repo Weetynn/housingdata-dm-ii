@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T11:53:26Z",
+  "_captured_run_id": "r_c4ed8db63ceb49ea98bffb9e6b5f17a5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote house (20 rows, 3 columns).",
+    "NOTE: PROC CONTENTS completed: 20 observations, 3 variables",
+    "NOTE: Output dataset OutliersBathrooms has 1 observations and 2 variables.",
+    "NOTE: Wrote OutliersListBathrooms (0 rows, 2 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

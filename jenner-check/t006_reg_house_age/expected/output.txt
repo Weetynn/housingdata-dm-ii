@@ -1,0 +1,23 @@
+                                 Linear Regression: Log-Transformed Price vs. House Age
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_price                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.13599      0.13599      0.64    0.4356
+Error                  18         3.84962      0.21387                    
+Corrected Total        19         3.98561                                 
+
+Root MSE           0.46246    R-Square            0.0341
+Dependent Mean      13.07769    Adj R-Sq           -0.0195
+Coeff Var          3.53624
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  13.25327         0.24326     54.48    <.0001
+house_age         1  -0.00492         0.00617     -0.80    0.4356
+
