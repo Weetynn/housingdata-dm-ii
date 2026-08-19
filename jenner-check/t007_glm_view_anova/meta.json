@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_glm_view_anova",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "a24a4c680b346a572847aed5b47b2fb7bd7e5655",
+  "source_commit": "dc586a773fecdac5b68f10691ed72eb558819c7d",
+  "notes": "Lines 1436-1457: Hypothesis 5 from the README ('rare views command premium prices') -- PROC GLM ANOVA of log_price on the view classification (CLASS view; MODEL log_price = view). 24 inline rows spanning view ratings 0-4 stand in for house_transformed."
+}

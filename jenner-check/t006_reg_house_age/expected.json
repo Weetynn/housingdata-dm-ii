@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T11:53:26Z",
+  "_captured_run_id": "r_b6757f2c47aa4c79bb5a95c573cab36b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote house_transformed (20 rows, 3 columns).",
+    "NOTE: Wrote house_transformed (20 rows, 5 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

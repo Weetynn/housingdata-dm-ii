@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_transform_scale",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "a24a4c680b346a572847aed5b47b2fb7bd7e5655",
+  "source_commit": "dc586a773fecdac5b68f10691ed72eb558819c7d",
+  "notes": "Lines 1127-1349: log-transform the skewed continuous variables (sqft_lot, price, sqft_basement, bed_bath_ratio, sqft_above, sqft_living, lot_utilization, sqft_lot15) then PROC STANDARD them to mean 0 / std 1, the exact sequence run before hypothesis testing. 10 inline rows stand in for house_filtered."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_median_impute",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "a24a4c680b346a572847aed5b47b2fb7bd7e5655",
+  "source_commit": "dc586a773fecdac5b68f10691ed72eb558819c7d",
+  "notes": "Lines 499-544: PROC MEANS computes per-variable medians into stats_continuous, then a DATA step reads them back with 'if _N_ = 1 then set stats_continuous' to impute missing continuous values across every observation. 10 inline rows (two with deliberately missing price/sqft_lot) stand in for house_imputed."
+}

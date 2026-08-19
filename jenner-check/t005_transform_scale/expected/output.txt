@@ -1,0 +1,16 @@
+                                                  The MEANS Procedure
+
+ Variable                      Mean        Std Dev
+ -------------------------------------------------
+ lat                     -0.0000000      1.0000000
+ long                    -0.0000000      1.0000000
+ log_bed_bath_ratio       0.0000000      1.0000000
+ house_age                0.0000000      1.0000000
+ log_sqft_lot             0.0000000      1.0000000
+ log_sqft_lot15           0.0000000      1.0000000
+ log_sqft_above          -0.0000000      1.0000000
+ log_sqft_basement        0.0000000      1.0000000
+ log_sqft_living          0.0000000      1.0000000
+ log_lot_utilization      0.0000000      1.0000000
+ -------------------------------------------------
+
